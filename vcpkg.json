@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "openhardwarelens",
+  "version-semver": "0.0.1",
+  "description": "Cross-platform, read-only hardware monitoring and diagnostics",
+  "homepage": "https://github.com/Fabrizziouo/OpenHardwareLens",
+  "license": "MPL-2.0",
+  "builtin-baseline": "aa3bfcc45f2578ac4a22983db3f661f07617b855",
+  "dependencies": [],
+  "features": {
+    "tests": {
+      "description": "Unit and CLI tests",
+      "dependencies": [
+        "catch2"
+      ]
+    }
+  }
+}

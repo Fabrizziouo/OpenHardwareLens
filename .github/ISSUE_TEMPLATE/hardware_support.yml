@@ -1,0 +1,36 @@
+name: Hardware support
+description: A sensor is missing, mislabeled or wrong on your machine.
+labels: [hardware, needs-triage]
+body:
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware
+      description: Exact CPU, GPU, and motherboard or laptop model.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What is missing or wrong?
+      description: Which sensor, what OpenHardwareLens shows, and what another tool (HWiNFO, sensors, nvidia-smi, ...) shows.
+    validations:
+      required: true
+  - type: textarea
+    id: dump
+    attributes:
+      label: Sensor dump
+      description: >
+        On Linux, the output of `sensors` and `ls -R /sys/class/hwmon/` helps a lot.
+        A dedicated `ohl dump` command is planned; once it exists, attach its output here.
+      render: text

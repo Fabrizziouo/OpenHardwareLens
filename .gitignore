@@ -1,0 +1,19 @@
+# Build trees
+/build/
+/out/
+
+# vcpkg
+/vcpkg_installed/
+
+# CMake user-local presets
+CMakeUserPresets.json
+
+# Tooling caches
+/.cache/
+/compile_commands.json
+
+# IDEs
+/.vs/
+/.idea/
+*.user
+*.suo
