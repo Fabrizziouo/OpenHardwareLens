@@ -4,10 +4,13 @@
 
 | | Windows | Linux |
 |---|---|---|
-| Compiler | MSVC 19.40+ (Visual Studio 2022 17.10+) | GCC 13+ or Clang 17+ |
+| Compiler | MSVC 19.44 (Visual Studio 2022 17.14) | GCC 13 or Clang 18 (as on Ubuntu 24.04) |
 | CMake | 3.25+ (bundled with Visual Studio) | 3.25+ |
 | Generator | Ninja (bundled with Visual Studio) | Ninja |
 | Dependencies | vcpkg (bundled with Visual Studio) | vcpkg, with `VCPKG_ROOT` set |
+
+The compiler versions above are the ones the project is built and tested with. Older
+compilers with full C++20 support, including `<format>`, may work but are not tested.
 
 Dependencies are declared in [`vcpkg.json`](../vcpkg.json) and pinned through its
 `builtin-baseline`. Today the only dependency is Catch2, used by the tests.

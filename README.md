@@ -44,7 +44,7 @@ Quick start on Windows (Visual Studio 2022 or Build Tools with the C++ workload)
 .\scripts\build.ps1
 ```
 
-On Linux (GCC 13+ or Clang 17+, CMake 3.25+, Ninja, and vcpkg with `VCPKG_ROOT` set):
+On Linux (CMake 3.25+, Ninja, and vcpkg with `VCPKG_ROOT` set; CI uses GCC 13 and Clang 18):
 
 ```sh
 cmake --preset linux-gcc-debug

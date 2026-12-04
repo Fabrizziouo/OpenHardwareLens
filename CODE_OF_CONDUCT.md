@@ -11,11 +11,16 @@ attacks, and discriminatory language are not tolerated.
 
 ## Reporting
 
-Report unacceptable behavior privately to the project maintainer,
-[@Fabrizziouo](https://github.com/Fabrizziouo), or through GitHub's
-[report content](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam)
-feature. All reports will be reviewed and investigated promptly and fairly, and the privacy of
-the reporter will be respected.
+The project does not have a dedicated private contact address yet. Until it does:
+
+- Report harmful content or users through GitHub's
+  [report content](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam)
+  feature, which reaches GitHub directly.
+- To reach the maintainer, [@Fabrizziouo](https://github.com/Fabrizziouo), open an issue
+  that asks to be contacted privately, **without describing the incident** in it.
+
+All reports will be reviewed and investigated promptly and fairly, and the privacy of the
+reporter will be respected.
 
 Enforcement follows the
 [Contributor Covenant enforcement guidelines](https://www.contributor-covenant.org/version/2/1/code_of_conduct/#enforcement-guidelines).
