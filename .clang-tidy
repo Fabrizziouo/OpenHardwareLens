@@ -25,5 +25,5 @@ WarningsAsErrors: '*'
 ExtraArgs:
   - -Wno-unused-command-line-argument
   - -Wno-unknown-argument
-HeaderFilterRegex: '(core|apps)/.*'
+HeaderFilterRegex: '.*[/\\](core|apps)[/\\].*'
 FormatStyle: file

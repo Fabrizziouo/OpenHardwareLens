@@ -5,12 +5,13 @@
 
 #pragma once
 
+#include <cstdint>
 #include <string>
 #include <string_view>
 
 namespace ohl {
 
-enum class Unit {
+enum class Unit : std::uint8_t {
     none,
     celsius,
     percent,

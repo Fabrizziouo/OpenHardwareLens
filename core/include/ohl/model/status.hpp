@@ -5,12 +5,13 @@
 
 #pragma once
 
+#include <cstdint>
 #include <string_view>
 
 namespace ohl {
 
 /// Outcome of a single sensor read. Only `ok` carries a value.
-enum class ReadingStatus {
+enum class ReadingStatus : std::uint8_t {
     ok,
     unavailable,
     permission_denied,
